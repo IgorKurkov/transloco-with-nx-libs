@@ -50,7 +50,7 @@
     "dotenv": "8.1.0",
     "ts-node": "~8.4.1",
     "tslint": "~5.20.0",
-    "eslint": "6.5.1",
+    "eslint": "10.1.0",
     "typescript": "~3.4.5",
     "prettier": "1.18.2",
     "@angular/compiler-cli": "^8.2.11",
